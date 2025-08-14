@@ -1,0 +1,31 @@
+{
+  "agent_name": "example_agent",
+  "version": "1.0.0",
+  "description": "Sample agent configuration for demonstrations",
+  "model": {
+    "provider": "anthropic",
+    "model_name": "claude-3-5-sonnet-20241022",
+    "temperature": 0.7,
+    "max_tokens": 4000
+  },
+  "capabilities": [
+    "text_generation",
+    "code_analysis",
+    "file_operations"
+  ],
+  "tools": [
+    "bash",
+    "file_search",
+    "web_search"
+  ],
+  "system_prompt": "You are a helpful AI assistant designed to perform various tasks efficiently and accurately.",
+  "parameters": {
+    "timeout": 30,
+    "max_retries": 3,
+    "logging_level": "INFO"
+  },
+  "environment": {
+    "working_directory": "./experiments",
+    "output_directory": "./results"
+  }
+}
